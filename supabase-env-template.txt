@@ -1,0 +1,33 @@
+# Supabase Configuration Template
+# Copy this to .env.local and fill in your actual values
+
+# Get these values from your Supabase project settings:
+# 1. Go to https://supabase.com/dashboard
+# 2. Select your project
+# 3. Go to Settings > API
+# 4. Copy the Project URL and anon public key
+
+NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+
+# Optional: For server-side operations (keep this secret!)
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
+
+# Resend Email Service Configuration
+# Get your API key from https://resend.com/api-keys
+# 1. Go to https://resend.com
+# 2. Sign up or log in
+# 3. Go to API Keys section
+# 4. Create a new API key and copy it here
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxx
+
+# Resend From Email Address
+# This should be a verified domain in Resend (or use onboarding@resend.dev for testing)
+# Format: name@yourdomain.com or onboarding@resend.dev
+RESEND_FROM_EMAIL=onboarding@resend.dev
+
+# Optional: Company name for emails
+NEXT_PUBLIC_COMPANY_NAME=BEC Hardscape & Landscape
+
+# Site URL for invitation links
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
